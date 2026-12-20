@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Netwerk Go</string>
+    <string name="brand_tagline">Structured App Blueprint • 47 Screens</string>
+    <string name="core_rule_unlock">10 Members to Unlock Lobby</string>
+    <string name="core_rule_max_lobbies">Max 2 Lobbies per Member</string>
+    <string name="blueprint_hub_title">Blueprint Hub</string>
+    <string name="blueprint_hub_subtitle">Tap any screen to preview its empty Compose scaffold and developer guide comments.</string>
+    <string name="blueprint_empty_title">Empty Screen Blueprint</string>
+    <string name="blueprint_empty_body">Ready for implementation. Replace the placeholder slot inside this screen file without affecting other modules.</string>
+    <string name="blueprint_notes_heading">Developer Guide &amp; TODOs</string>
+    <string name="cd_app_logo">Netwerk Go logo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_open_screen">Open screen blueprint</string>
+    <string name="cd_toggle_notes">Toggle developer notes</string>
+    <string name="cd_toggle_module">Expand or collapse module</string>
+    <string name="cd_search">Search screens</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_open_splash">Preview entry flow</string>
+</resources>

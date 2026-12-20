@@ -1,0 +1,6 @@
+{
+  "name": "Netwerk Go",
+  "description": "Structured Android Jetpack Compose blueprint for Netwerk Go with 47 empty screen scaffolds across 7 modules for 2-developer GitHub fork collaboration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
